@@ -4,7 +4,7 @@ Intelligent local OCR and document ingestion application using Ollama light LLMs
 
 ![Ollama OCR Studio Dashboard UI](assets/screenshot.png)
 
-Refer to the full [USAGE_GUIDE.md](USAGE_GUIDE.md) for detailed instructions and [enterprise-solution.md](enterprise-solution.md) for the Enterprise IDP comparative study.
+Refer to the full [User Guide](User-Guide) for detailed instructions and [Enterprise Solution](Enterprise-Solution) for the Enterprise IDP comparative study.
 
 
 ## Quick Commands
